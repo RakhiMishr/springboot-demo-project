@@ -1,0 +1,486 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+.navbar{
+    width: 100%;
+    height: 60px;
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #f1efef;
+    
+}
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+nav ul li {
+    top:0px;
+    position: relative;
+    left:100px;
+    padding: 15px 20px;
+    display: inline;
+    margin-right: 20px;
+}
+nav ul li a {
+    color: rgb(18, 16, 107);
+    text-decoration: none;
+}
+nav ul li a:hover {
+    text-decoration: underline;
+    color: rgb(255, 0, 0);
+}
+nav ul li a.active {
+    font-weight: bold;
+    text-decoration: underline;
+}
+nav ul li a.active:hover {
+    text-decoration: none;
+}
+nav ul li a:visited {
+    color: rgb(84, 19, 204);
+}
+nav ul li a:visited:hover {
+    color: rgb(241, 19, 19);
+}
+.hero{
+    width: 100%;
+    height: 90vh;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-image: url(images/A.jpg);
+    
+
+    background-size: cover;
+    
+}
+
+
+.hero:hover {
+    animation: identifier 10s infinite;
+}
+
+@keyframes identifier {
+    0% {
+        background-image: url(images/B.jpg);
+    }
+
+    25% {
+        background-image: url(images/A.jpg);
+    }
+
+    50% {
+        background-image: url(images/C.jpg);
+    }
+
+    75% {
+        background-image: url(images/B.jpg);
+    }
+
+    100% {
+        background-image: url(images/C.jpg);
+    }
+}
+.from{
+    width: 350px;
+    height: 390px;
+    background-color: rgba(19, 11, 11, 0.8);
+    box-shadow: 0 2px 10px rgba(211, 17, 17, 0.1);
+    border-radius: 10px;
+    padding: 20px;
+    margin: 150px auto;
+    margin-left: 850px;
+
+
+}
+.from h1 ,h2 ,h3 {
+    color: white;
+
+}
+.from input{
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: red;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(250, 246, 246, 0.1);
+}
+.from button {
+    width:90%;
+    height: 35px;
+    padding: 10px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+
+}
+.from button:hover {
+    background-color: #454ea0;
+}
+
+
+h2 {
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    font-weight: bold;
+    color: #222;
+}
+
+p {
+    margin-bottom: 15px;
+    color: #555;
+}
+.about-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding: 60px 10%;
+    background: #fff;
+}
+.titlepage {
+    flex: 1;
+    max-width: 50%;
+    position: absolute;
+    
+
+
+}
+
+.titlepage h2 {
+    font-size: 38px;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: #000;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+/* लाल सजावट underline जैसा */
+.titlepage h2::before,
+.titlepage h2::after {
+    content: "";
+    position: absolute;
+    background: red;
+    width: 20px;
+    height: 3px;
+    top: -10px;
+    left: -10px;
+    transform: rotate(-20deg);
+}
+.titlepage h2::after {
+    top: auto;
+    bottom: -10px;
+    left: auto;
+    right: -10px;
+    transform: rotate(20deg);
+}
+
+.titlepage p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+/* Read More Button */
+.read_more {
+    display: inline-block;
+    background: #000;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 12px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+.read_more:hover {
+    background: #ca3333;
+}
+
+/* RIGHT SIDE IMAGE */
+.about{
+    margin-top: 20px;
+    
+}
+
+.about_img {
+    flex: 1;
+    max-width: 60%;
+    text-align: center;
+    position: relative;
+}
+.about_img img {
+    width:80vh;
+    border-radius: 12px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+    margin-left: 250px;
+}
+.about_img img:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+
+/* ✅ Responsive */
+@media (max-width: 768px) {
+    .about-section {
+        flex-direction: column;
+        text-align: center;
+    }
+    .titlepage, .about_img {
+        max-width: 100%;
+    }
+    .titlepage h2::before,
+    .titlepage h2::after {
+        display: none;
+    }
+}
+
+/* Our Room Section */
+.our_room {
+    background: #f8f9fa;   /* हल्का बैकग्राउंड */
+    padding: 60px 0;
+    text-align: center;
+    position: relative;
+
+}
+
+.titlepage {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: center;
+    margin-bottom: 40px;
+    position: relative;
+
+}
+
+.titlepage h2 {
+    font-size: 36px;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: #000;
+    position: relative;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+/* लाल सजावट */
+.titlepage h2::before,
+.titlepage h2::after {
+    content: "";
+    position: absolute;
+    width: 20px;
+    height: 3px;
+    background: red;
+    top: -10px;
+    transform: rotate(-20deg);
+}
+.titlepage h2::before {
+    left: -20px;
+}
+.titlepage h2::after {
+    right: -20px;
+    transform: rotate(20deg);
+}
+
+.titlepage p {
+    font-size: 16px;
+    color: #555;
+}
+
+/* Room Card */
+.room {
+    background: #fff;
+    border-radius: 6px;
+    overflow: hidden;
+    margin-bottom: 30px;
+    transition: all 0.3s ease;
+    box-shadow: 0px 3px 12px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    width: 300px;
+    margin: 20px;
+    gap: 15px;
+    position: relative;
+}
+
+.room:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 6px 20px rgba(0,0,0,0.15);
+}
+
+.room_img img {
+    width: 200px;
+    max-height: 200px; /* यहाँ ऊँचाई छोटी की */
+    object-fit: cover; /* इमेज कटे नहीं, सही स्केल में रहे */
+    border-radius: 8px;
+}
+
+.bed_room {
+    padding: 20px;
+    text-align: center;
+}
+
+.bed_room h3 {
+    font-size: 20px;
+    font-weight: 300;
+    margin-bottom: 10px;
+    color: #000;
+}
+
+.bed_room p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+}
+
+.gallery_img {
+    width: 200px;
+    max-height: 200px; /* यहाँ ऊँचाई छोटी की */
+    object-fit: cover; /* इमेज कटे नहीं, सही स्केल में रहे */
+    border-radius: 8px;
+}
+
+.gallery_img img {
+    width: 100%;
+    display:flex;
+    transition: transform 0.3s ease;
+}
+
+.gallery_img:hover img {
+    transform: scale(1.05);
+}
+
+.blog_box {
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+
+    background-image: url('blog1.jpg');
+    border-radius: 8px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    margin-bottom: 30px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+.blog_box:hover {
+    transform: translateY(-5px);
+}
+
+.blog_img img {
+    width: 200px;
+    max-height: 200px; /* यहाँ ऊँचाई छोटी की */
+    object-fit: cover; /* इमेज कटे नहीं, सही स्केल में रहे */
+    border-radius: 8px;
+}
+
+.blog_room {
+    padding: 15px;
+}
+
+.blog_room h3 {
+    font-size: 20px;
+    color: #222;
+}
+
+.blog_room span {
+    display: block;
+    font-size: 14px;
+    color: #888;
+    margin-bottom: 10px;
+}
+
+.contactus, .textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.send_btn {
+    background: #ff5a5f;
+    color: #fff;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+}
+
+.send_btn:hover {
+    background: #e0484c;
+}
+
+.footer {
+    background: #222;
+    color: #ccc;
+    padding: 40px 0;
+}
+
+.footer h3 {
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+.footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer ul li {
+    margin-bottom: 10px;
+    color: #bbb;
+}
+
+.footer ul li a {
+    color: #bbb;
+    text-decoration: none;
+}
+
+.footer ul li a:hover {
+    color: #fff;
+}
+
+
+.social_icon li {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.social_icon li a {
+    color: #fff;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+.social_icon li a:hover {
+    color: #ff5a5f;
+}
+
+
+.copyright {
+    background: #111;
+    padding: 15px 0;
+    text-align: center;
+    color: #777;
+    font-size: 14px;
+}
+
+
